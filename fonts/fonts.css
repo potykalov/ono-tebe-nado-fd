@@ -1,6 +1,7 @@
 @font-face {
-  font-family: Raleway;
+  font-family: "Raleway";
   src:
+    local('Raleway Regular'), local('Raleway-Regular'),
     url(./Raleway-Regular.woff2) format('woff2'),
     url(./Raleway-Regular.woff) format('woff');
   font-weight: normal;
@@ -8,8 +9,9 @@
 }
 
 @font-face {
-  font-family: Raleway;
-  src:
+  font-family: "Raleway";
+  src: 
+    local('Raleway Bold'), local('Raleway-Bold'),
     url(./Raleway-Bold.woff2) format('woff2'),
     url(./Raleway-Bold.woff) format('woff');
   font-weight: bold;
