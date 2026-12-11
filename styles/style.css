@@ -53,8 +53,8 @@
 }
 
 .header__links-list-item_no-bullit {
-  list-style-type: none;
   padding: 0;
+  list-style-type: none;
 }
 
 .header__link {
@@ -294,9 +294,9 @@
   color: #000;
   font-weight: 400;
   font-size: 18px;
+  text-align: center;
   text-underline-position: under;
   text-transform: lowercase;
-  text-align: center;
 }
 
 .footer__menu-list {
